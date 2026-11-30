@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "wikipedia_de_animales/1.0.0": {
+        "runtime": {
+          "wikipedia_de_animales.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "wikipedia_de_animales/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

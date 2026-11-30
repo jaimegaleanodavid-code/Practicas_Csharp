@@ -1,0 +1,15 @@
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole\CalculadoraConsole\bin\Debug\net10.0\CalculadoraConsole.exe
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole\CalculadoraConsole\bin\Debug\net10.0\CalculadoraConsole.deps.json
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole\CalculadoraConsole\bin\Debug\net10.0\CalculadoraConsole.runtimeconfig.json
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole\CalculadoraConsole\bin\Debug\net10.0\CalculadoraConsole.dll
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole\CalculadoraConsole\bin\Debug\net10.0\CalculadoraConsole.pdb
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole\CalculadoraConsole\obj\Debug\net10.0\CalculadoraConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole\CalculadoraConsole\obj\Debug\net10.0\CalculadoraConsole.AssemblyInfoInputs.cache
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole\CalculadoraConsole\obj\Debug\net10.0\CalculadoraConsole.AssemblyInfo.cs
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole\CalculadoraConsole\obj\Debug\net10.0\CalculadoraConsole.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole\CalculadoraConsole\obj\Debug\net10.0\CalculadoraConsole.dll
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole\CalculadoraConsole\obj\Debug\net10.0\refint\CalculadoraConsole.dll
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole\CalculadoraConsole\obj\Debug\net10.0\CalculadoraConsole.pdb
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole\CalculadoraConsole\obj\Debug\net10.0\CalculadoraConsole.genruntimeconfig.cache
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole\CalculadoraConsole\obj\Debug\net10.0\ref\CalculadoraConsole.dll
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole\CalculadoraConsole\obj\Debug\net10.0\Calculad.DC09B30C.Up2Date

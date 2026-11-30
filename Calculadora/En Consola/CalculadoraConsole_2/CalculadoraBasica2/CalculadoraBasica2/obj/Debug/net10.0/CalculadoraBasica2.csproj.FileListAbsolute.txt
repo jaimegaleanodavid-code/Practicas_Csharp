@@ -1,0 +1,15 @@
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole_2\CalculadoraBasica2\CalculadoraBasica2\obj\Debug\net10.0\CalculadoraBasica2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole_2\CalculadoraBasica2\CalculadoraBasica2\obj\Debug\net10.0\CalculadoraBasica2.AssemblyInfoInputs.cache
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole_2\CalculadoraBasica2\CalculadoraBasica2\obj\Debug\net10.0\CalculadoraBasica2.AssemblyInfo.cs
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole_2\CalculadoraBasica2\CalculadoraBasica2\obj\Debug\net10.0\CalculadoraBasica2.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole_2\CalculadoraBasica2\CalculadoraBasica2\bin\Debug\net10.0\CalculadoraBasica2.exe
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole_2\CalculadoraBasica2\CalculadoraBasica2\bin\Debug\net10.0\CalculadoraBasica2.deps.json
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole_2\CalculadoraBasica2\CalculadoraBasica2\bin\Debug\net10.0\CalculadoraBasica2.runtimeconfig.json
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole_2\CalculadoraBasica2\CalculadoraBasica2\bin\Debug\net10.0\CalculadoraBasica2.dll
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole_2\CalculadoraBasica2\CalculadoraBasica2\bin\Debug\net10.0\CalculadoraBasica2.pdb
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole_2\CalculadoraBasica2\CalculadoraBasica2\obj\Debug\net10.0\CalculadoraBasica2.dll
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole_2\CalculadoraBasica2\CalculadoraBasica2\obj\Debug\net10.0\refint\CalculadoraBasica2.dll
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole_2\CalculadoraBasica2\CalculadoraBasica2\obj\Debug\net10.0\CalculadoraBasica2.pdb
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole_2\CalculadoraBasica2\CalculadoraBasica2\obj\Debug\net10.0\CalculadoraBasica2.genruntimeconfig.cache
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole_2\CalculadoraBasica2\CalculadoraBasica2\obj\Debug\net10.0\ref\CalculadoraBasica2.dll
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole_2\CalculadoraBasica2\CalculadoraBasica2\obj\Debug\net10.0\Calculad.384F8A2E.Up2Date
