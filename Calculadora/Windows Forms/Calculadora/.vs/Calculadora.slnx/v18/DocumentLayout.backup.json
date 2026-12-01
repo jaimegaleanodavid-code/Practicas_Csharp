@@ -7,7 +7,7 @@
       "RelativeMoniker": "D:0:0:{06AD234A-F26D-4A54-835F-5B1DDFD5ED74}|Calculadora\\Calculadora.csproj|solutionrelative:calculadora\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{06AD234A-F26D-4A54-835F-5B1DDFD5ED74}|Calculadora\\Calculadora.csproj|c:\\users\\user\\onedrive\\documents\\unan\\mini proyectos de aprendizaje\\c#\\calculadora\\windows forms\\calculadora\\calculadora\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{06AD234A-F26D-4A54-835F-5B1DDFD5ED74}|Calculadora\\Calculadora.csproj|C:\\Users\\User\\OneDrive\\Documents\\UNAN\\Mini proyectos de aprendizaje\\C#\\Calculadora\\Windows Forms\\Calculadora\\calculadora\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{06AD234A-F26D-4A54-835F-5B1DDFD5ED74}|Calculadora\\Calculadora.csproj|solutionrelative:calculadora\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -34,9 +34,9 @@
               "Title": "Form1.cs",
               "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Documents\\UNAN\\Mini proyectos de aprendizaje\\C#\\Calculadora\\Windows Forms\\Calculadora\\Calculadora\\Form1.cs",
               "RelativeDocumentMoniker": "Calculadora\\Form1.cs",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Documents\\UNAN\\Mini proyectos de aprendizaje\\C#\\Calculadora\\Windows Forms\\Calculadora\\Calculadora\\Form1.cs*",
-              "RelativeToolTip": "Calculadora\\Form1.cs*",
-              "ViewState": "AgIAAPsAAAAAAAAAAAAAwBABAAANAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Documents\\UNAN\\Mini proyectos de aprendizaje\\C#\\Calculadora\\Windows Forms\\Calculadora\\Calculadora\\Form1.cs",
+              "RelativeToolTip": "Calculadora\\Form1.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAIwGYAAAByAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-30T17:27:15.343Z",
               "EditorCaption": ""
@@ -47,8 +47,8 @@
               "Title": "Form1.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Documents\\UNAN\\Mini proyectos de aprendizaje\\C#\\Calculadora\\Windows Forms\\Calculadora\\Calculadora\\Form1.cs",
               "RelativeDocumentMoniker": "Calculadora\\Form1.cs",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Documents\\UNAN\\Mini proyectos de aprendizaje\\C#\\Calculadora\\Windows Forms\\Calculadora\\Calculadora\\Form1.cs [Dise\u00F1o]*",
-              "RelativeToolTip": "Calculadora\\Form1.cs [Dise\u00F1o]*",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Documents\\UNAN\\Mini proyectos de aprendizaje\\C#\\Calculadora\\Windows Forms\\Calculadora\\Calculadora\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Calculadora\\Form1.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-27T02:30:26.062Z",
               "EditorCaption": " [Dise\u00F1o]"

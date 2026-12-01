@@ -30,6 +30,7 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
             this.panel1 = new System.Windows.Forms.Panel();
+            this.lblResultado = new System.Windows.Forms.Label();
             this.btn0 = new System.Windows.Forms.Button();
             this.btnpunto = new System.Windows.Forms.Button();
             this.btnigual = new System.Windows.Forms.Button();
@@ -46,9 +47,8 @@
             this.btndivicion = new System.Windows.Forms.Button();
             this.btnmultiplicacion = new System.Windows.Forms.Button();
             this.btnmenos = new System.Windows.Forms.Button();
-            this.btnborrartodo = new System.Windows.Forms.Button();
-            this.btnborrar = new System.Windows.Forms.Button();
-            this.lblResultado = new System.Windows.Forms.Label();
+            this.btnDel = new System.Windows.Forms.Button();
+            this.btnRetroceso = new System.Windows.Forms.Button();
             this.label2 = new System.Windows.Forms.Label();
             this.panel1.SuspendLayout();
             this.SuspendLayout();
@@ -62,6 +62,16 @@
             this.panel1.Size = new System.Drawing.Size(319, 78);
             this.panel1.TabIndex = 0;
             // 
+            // lblResultado
+            // 
+            this.lblResultado.AutoSize = true;
+            this.lblResultado.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblResultado.Location = new System.Drawing.Point(17, 12);
+            this.lblResultado.Name = "lblResultado";
+            this.lblResultado.Size = new System.Drawing.Size(78, 16);
+            this.lblResultado.TabIndex = 24;
+            this.lblResultado.Text = "Resultado";
+            // 
             // btn0
             // 
             this.btn0.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -71,7 +81,7 @@
             this.btn0.TabIndex = 0;
             this.btn0.Text = "0";
             this.btn0.UseVisualStyleBackColor = true;
-            this.btn0.Click += new System.EventHandler(this.btn0_Click);
+            this.btn0.Click += new System.EventHandler(this.btnCaracter_Click);
             // 
             // btnpunto
             // 
@@ -82,7 +92,7 @@
             this.btnpunto.TabIndex = 2;
             this.btnpunto.Text = ".";
             this.btnpunto.UseVisualStyleBackColor = true;
-            this.btnpunto.Click += new System.EventHandler(this.btnpunto_Click);
+            this.btnpunto.Click += new System.EventHandler(this.btnCaracter_Click);
             // 
             // btnigual
             // 
@@ -93,6 +103,7 @@
             this.btnigual.TabIndex = 3;
             this.btnigual.Text = "=";
             this.btnigual.UseVisualStyleBackColor = true;
+            this.btnigual.Click += new System.EventHandler(this.btnigual_Click_1);
             // 
             // btnmas
             // 
@@ -103,7 +114,7 @@
             this.btnmas.TabIndex = 4;
             this.btnmas.Text = "+";
             this.btnmas.UseVisualStyleBackColor = true;
-            this.btnmas.Click += new System.EventHandler(this.btnmas_Click);
+            this.btnmas.Click += new System.EventHandler(this.btnCaracter_Click);
             // 
             // btn7
             // 
@@ -114,7 +125,7 @@
             this.btn7.TabIndex = 6;
             this.btn7.Text = " 7";
             this.btn7.UseVisualStyleBackColor = true;
-            this.btn7.Click += new System.EventHandler(this.btn7_Click);
+            this.btn7.Click += new System.EventHandler(this.btnCaracter_Click);
             // 
             // btn4
             // 
@@ -125,7 +136,7 @@
             this.btn4.TabIndex = 7;
             this.btn4.Text = "4";
             this.btn4.UseVisualStyleBackColor = true;
-            this.btn4.Click += new System.EventHandler(this.btn4_Click);
+            this.btn4.Click += new System.EventHandler(this.btnCaracter_Click);
             // 
             // btn1
             // 
@@ -136,7 +147,7 @@
             this.btn1.TabIndex = 8;
             this.btn1.Text = "1";
             this.btn1.UseVisualStyleBackColor = true;
-            this.btn1.Click += new System.EventHandler(this.btn1_Click);
+            this.btn1.Click += new System.EventHandler(this.btnCaracter_Click);
             // 
             // btn8
             // 
@@ -147,7 +158,7 @@
             this.btn8.TabIndex = 9;
             this.btn8.Text = "8";
             this.btn8.UseVisualStyleBackColor = true;
-            this.btn8.Click += new System.EventHandler(this.btn8_Click);
+            this.btn8.Click += new System.EventHandler(this.btnCaracter_Click);
             // 
             // btn5
             // 
@@ -158,7 +169,7 @@
             this.btn5.TabIndex = 11;
             this.btn5.Text = "5";
             this.btn5.UseVisualStyleBackColor = true;
-            this.btn5.Click += new System.EventHandler(this.btn5_Click);
+            this.btn5.Click += new System.EventHandler(this.btnCaracter_Click);
             // 
             // btn2
             // 
@@ -169,7 +180,7 @@
             this.btn2.TabIndex = 12;
             this.btn2.Text = "2";
             this.btn2.UseVisualStyleBackColor = true;
-            this.btn2.Click += new System.EventHandler(this.btn2_Click);
+            this.btn2.Click += new System.EventHandler(this.btnCaracter_Click);
             // 
             // btn9
             // 
@@ -180,7 +191,7 @@
             this.btn9.TabIndex = 13;
             this.btn9.Text = "9";
             this.btn9.UseVisualStyleBackColor = true;
-            this.btn9.Click += new System.EventHandler(this.btn9_Click);
+            this.btn9.Click += new System.EventHandler(this.btnCaracter_Click);
             // 
             // btn6
             // 
@@ -191,7 +202,7 @@
             this.btn6.TabIndex = 15;
             this.btn6.Text = "6\r\n";
             this.btn6.UseVisualStyleBackColor = true;
-            this.btn6.Click += new System.EventHandler(this.btn6_Click);
+            this.btn6.Click += new System.EventHandler(this.btnCaracter_Click);
             // 
             // btn3
             // 
@@ -202,7 +213,7 @@
             this.btn3.TabIndex = 16;
             this.btn3.Text = "3";
             this.btn3.UseVisualStyleBackColor = true;
-            this.btn3.Click += new System.EventHandler(this.btn3_Click);
+            this.btn3.Click += new System.EventHandler(this.btnCaracter_Click);
             // 
             // btndivicion
             // 
@@ -213,7 +224,7 @@
             this.btndivicion.TabIndex = 18;
             this.btndivicion.Text = "/";
             this.btndivicion.UseVisualStyleBackColor = true;
-            this.btndivicion.Click += new System.EventHandler(this.btndivicion_Click);
+            this.btndivicion.Click += new System.EventHandler(this.btnCaracter_Click);
             // 
             // btnmultiplicacion
             // 
@@ -224,7 +235,7 @@
             this.btnmultiplicacion.TabIndex = 19;
             this.btnmultiplicacion.Text = "X";
             this.btnmultiplicacion.UseVisualStyleBackColor = true;
-            this.btnmultiplicacion.Click += new System.EventHandler(this.btnmultiplicacion_Click);
+            this.btnmultiplicacion.Click += new System.EventHandler(this.btnCaracter_Click);
             // 
             // btnmenos
             // 
@@ -235,39 +246,29 @@
             this.btnmenos.TabIndex = 20;
             this.btnmenos.Text = "-";
             this.btnmenos.UseVisualStyleBackColor = true;
-            this.btnmenos.Click += new System.EventHandler(this.btnmenos_Click);
+            this.btnmenos.Click += new System.EventHandler(this.btnCaracter_Click);
             // 
-            // btnborrartodo
+            // btnDel
             // 
-            this.btnborrartodo.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnborrartodo.Location = new System.Drawing.Point(10, 108);
-            this.btnborrartodo.Name = "btnborrartodo";
-            this.btnborrartodo.Size = new System.Drawing.Size(132, 56);
-            this.btnborrartodo.TabIndex = 22;
-            this.btnborrartodo.Text = "DEL";
-            this.btnborrartodo.UseVisualStyleBackColor = true;
-            this.btnborrartodo.Click += new System.EventHandler(this.btnborrartodo_Click);
+            this.btnDel.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnDel.Location = new System.Drawing.Point(10, 108);
+            this.btnDel.Name = "btnDel";
+            this.btnDel.Size = new System.Drawing.Size(132, 56);
+            this.btnDel.TabIndex = 22;
+            this.btnDel.Text = "DEL";
+            this.btnDel.UseVisualStyleBackColor = true;
+            this.btnDel.Click += new System.EventHandler(this.btnborrartodo_Click);
             // 
-            // btnborrar
+            // btnRetroceso
             // 
-            this.btnborrar.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnborrar.Location = new System.Drawing.Point(156, 109);
-            this.btnborrar.Name = "btnborrar";
-            this.btnborrar.Size = new System.Drawing.Size(132, 56);
-            this.btnborrar.TabIndex = 23;
-            this.btnborrar.Text = "<<<";
-            this.btnborrar.UseVisualStyleBackColor = true;
-            this.btnborrar.Click += new System.EventHandler(this.btnborrar_Click);
-            // 
-            // lblResultado
-            // 
-            this.lblResultado.AutoSize = true;
-            this.lblResultado.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblResultado.Location = new System.Drawing.Point(17, 12);
-            this.lblResultado.Name = "lblResultado";
-            this.lblResultado.Size = new System.Drawing.Size(78, 16);
-            this.lblResultado.TabIndex = 24;
-            this.lblResultado.Text = "Resultado";
+            this.btnRetroceso.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnRetroceso.Location = new System.Drawing.Point(156, 109);
+            this.btnRetroceso.Name = "btnRetroceso";
+            this.btnRetroceso.Size = new System.Drawing.Size(132, 56);
+            this.btnRetroceso.TabIndex = 23;
+            this.btnRetroceso.Text = "<<<";
+            this.btnRetroceso.UseVisualStyleBackColor = true;
+            this.btnRetroceso.Click += new System.EventHandler(this.btnborrar_Click);
             // 
             // label2
             // 
@@ -284,8 +285,8 @@
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
             this.ClientSize = new System.Drawing.Size(303, 451);
             this.Controls.Add(this.label2);
-            this.Controls.Add(this.btnborrar);
-            this.Controls.Add(this.btnborrartodo);
+            this.Controls.Add(this.btnRetroceso);
+            this.Controls.Add(this.btnDel);
             this.Controls.Add(this.btnmenos);
             this.Controls.Add(this.btnmultiplicacion);
             this.Controls.Add(this.btndivicion);
@@ -332,8 +333,8 @@
         private System.Windows.Forms.Button btndivicion;
         private System.Windows.Forms.Button btnmultiplicacion;
         private System.Windows.Forms.Button btnmenos;
-        private System.Windows.Forms.Button btnborrartodo;
-        private System.Windows.Forms.Button btnborrar;
+        private System.Windows.Forms.Button btnDel;
+        private System.Windows.Forms.Button btnRetroceso;
         private System.Windows.Forms.Label lblResultado;
         private System.Windows.Forms.Label label2;
     }

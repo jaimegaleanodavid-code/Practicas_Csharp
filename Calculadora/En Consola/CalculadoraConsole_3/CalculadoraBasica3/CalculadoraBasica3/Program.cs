@@ -35,7 +35,7 @@ public class Program
                     num1 = Convert.ToDouble(Console.ReadLine());
                     Console.WriteLine("Ingrese el segundo número: ");
                     num2 = Convert.ToDouble(Console.ReadLine());
-                    resultado = num1 + num2;
+                    resultado = sumar(num1, num2);
                     Console.WriteLine($"El resultado de la suma es: {resultado}");
                     break;
 
@@ -44,7 +44,7 @@ public class Program
                     num1 = Convert.ToDouble(Console.ReadLine());
                     Console.WriteLine("Ingrese el segundo número: ");
                     num2 = Convert.ToDouble(Console.ReadLine());
-                    resultado = num1 - num2;
+                    resultado = restar(num1, num2);
                     Console.WriteLine($"El resultado de la resta es: {resultado}");
                     break;
 
@@ -53,7 +53,7 @@ public class Program
                     num1 = Convert.ToDouble(Console.ReadLine());
                     Console.WriteLine("Ingrese el segundo número: ");
                     num2 = Convert.ToDouble(Console.ReadLine());
-                    resultado = num1 * num2;
+                    resultado = multiplicar(num1, num2);
                     Console.WriteLine($"El resultado de la multiplicación es: {resultado}");
                     break;
 
@@ -72,9 +72,42 @@ public class Program
                 default:
                     Console.WriteLine("Opción inválida. Por favor, seleccione una opción válida.");
                     break;
+
+
             }
 
+            if (opcion != 0)
+            {
+                Console.WriteLine("Presione cualquier tecla para continuar...");
+                Console.ReadKey();
+            }
+
+        } while (opcion != 0);
+    }
+
+
+    static double sumar(double a, double b)
+    {
+        return a + b;
+    }
+
+    static double restar(double a, double b)
+    {
+        return a - b;
+    }
+
+    static double multiplicar(double a, double b)
+    {
+        return a * b;
+    }
+
+    static double Dividir(double a, double b)
+    {
+        if (b == 0)
+        {
+            Console.WriteLine("Error: No se puede dividir entre cero.");
+            return double.NaN;
         }
-        while (opcion != 5);
+        return a / b;
     }
 }

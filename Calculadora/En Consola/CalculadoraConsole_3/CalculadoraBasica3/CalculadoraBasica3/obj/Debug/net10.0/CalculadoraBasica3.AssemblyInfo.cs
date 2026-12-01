@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CalculadoraBasica3")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d70863c3eb4347be46a312bbe7284935e601da72")]
 [assembly: System.Reflection.AssemblyProductAttribute("CalculadoraBasica3")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CalculadoraBasica3")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

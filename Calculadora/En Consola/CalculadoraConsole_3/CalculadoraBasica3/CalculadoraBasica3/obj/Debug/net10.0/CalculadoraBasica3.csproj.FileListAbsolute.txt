@@ -1,0 +1,16 @@
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole_3\CalculadoraBasica3\CalculadoraBasica3\bin\Debug\net10.0\CalculadoraBasica3.exe
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole_3\CalculadoraBasica3\CalculadoraBasica3\bin\Debug\net10.0\CalculadoraBasica3.deps.json
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole_3\CalculadoraBasica3\CalculadoraBasica3\bin\Debug\net10.0\CalculadoraBasica3.runtimeconfig.json
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole_3\CalculadoraBasica3\CalculadoraBasica3\bin\Debug\net10.0\CalculadoraBasica3.dll
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole_3\CalculadoraBasica3\CalculadoraBasica3\bin\Debug\net10.0\CalculadoraBasica3.pdb
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole_3\CalculadoraBasica3\CalculadoraBasica3\obj\Debug\net10.0\CalculadoraBasica3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole_3\CalculadoraBasica3\CalculadoraBasica3\obj\Debug\net10.0\CalculadoraBasica3.AssemblyInfoInputs.cache
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole_3\CalculadoraBasica3\CalculadoraBasica3\obj\Debug\net10.0\CalculadoraBasica3.AssemblyInfo.cs
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole_3\CalculadoraBasica3\CalculadoraBasica3\obj\Debug\net10.0\CalculadoraBasica3.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole_3\CalculadoraBasica3\CalculadoraBasica3\obj\Debug\net10.0\CalculadoraBasica3.sourcelink.json
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole_3\CalculadoraBasica3\CalculadoraBasica3\obj\Debug\net10.0\CalculadoraBasica3.dll
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole_3\CalculadoraBasica3\CalculadoraBasica3\obj\Debug\net10.0\refint\CalculadoraBasica3.dll
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole_3\CalculadoraBasica3\CalculadoraBasica3\obj\Debug\net10.0\CalculadoraBasica3.pdb
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole_3\CalculadoraBasica3\CalculadoraBasica3\obj\Debug\net10.0\CalculadoraBasica3.genruntimeconfig.cache
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole_3\CalculadoraBasica3\CalculadoraBasica3\obj\Debug\net10.0\ref\CalculadoraBasica3.dll
+C:\Users\User\OneDrive\Documents\UNAN\Mini proyectos de aprendizaje\C#\Calculadora\En Consola\CalculadoraConsole_3\CalculadoraBasica3\CalculadoraBasica3\obj\Debug\net10.0\Calculad.34508A2E.Up2Date
